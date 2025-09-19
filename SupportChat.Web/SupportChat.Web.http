@@ -1,0 +1,6 @@
+@SupportChat.Web_HostAddress = http://localhost:5057
+
+GET {{SupportChat.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

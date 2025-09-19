@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "SupportChat API",
+    "_postman_id": "b1e4f5e8-1234-5678-9101-abcdef123456",
+    "description": "Postman collection for SupportChat API (Redis-backed)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/api/chats",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "chats"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Poll Heartbeat",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:5000/api/chats/{{chatId}}/poll",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "chats", "{{chatId}}", "poll"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "End Chat",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:5000/api/chats/{{chatId}}/end",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "chats", "{{chatId}}", "end"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Chat Status",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/chats/{{chatId}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "chats", "{{chatId}}"]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "chatId",
+      "value": "00000000-0000-0000-0000-000000000000",
+      "type": "string"
+    }
+  ]
+}
